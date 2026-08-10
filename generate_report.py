@@ -1,7 +1,7 @@
 
 import sqlite3
 import pandas as pd 
-conn = sqlite3.connect( r"C:\Users\Rana Alzorgan\Desktop\Data Analysis\Data Analysis Task #8\store.db")
+conn = sqlite3.connect("store.db")
 cursor = conn.cursor()
 
 monthly_quantity_query = '''
